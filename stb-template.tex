@@ -427,6 +427,9 @@ On a mechanism suitable for measuring with precision the work transmitted by a m
 % Coriolis — Original p. 1
 % =========================
 \newpage
+% Restart the folios at the first numbered page of the 1829 edition.
+\pagenumbering{arabic}
+\markboth{Chapter I}{Chapter I}
 
 \begin{center}
 {\Large\bfseries ON THE CALCULATION}\\[2mm]
@@ -448,11 +451,13 @@ Review of the Preliminaries of Dynamics. — Equation of \textit{living forces}.
 \vspace{6mm}
 
 \noindent
-(1) Machines may be studied from three different points of view: 1°. by considering the forces that arise in the state of equilibrium, as is done in the lever, the screw, the pulleys, and in all machines intended rather to exert great efforts than to produce motion; this is the domain of Statics. 2°. By considering displacement alone in order to understand the dependencies of motion, as is done in the study of the different modes of transmission of motion and of all mechanisms whose object is to substitute for the dexterity of man; this is the domain of Geometry. 3°. Finally, by considering at once the forces and the motion, as is done in machines intended for manufactures of every kind, where the economy of the motor must be taken into account; this is the do-
+(1) Machines may be studied from three different points of view: 1°. by considering the forces that arise in the state of equilibrium, as is done in the lever, the screw, the blocks and tackle, and in all machines intended rather to exert great efforts than to produce motion; this is the domain of Statics. 2°. By considering displacement alone in order to understand the dependencies of motion, as is done in the study of the different modes of transmission of motion and of all mechanisms intended to supply the place of human dexterity; this is the domain of Geometry. 3°. Finally, by considering at once the forces and the motion, as is done in machines intended for manufactures of every kind, where the economy of the motor must be taken into account; this is the
 \newpage
 % ----- Original Page 2 -----
 
-marne of Dynamics. It is under this latter point of view alone that we shall study machines.
+% Restore the word "domaine" split across pp. 1 and 2.
+\noindent
+domain of Dynamics. It is under this latter point of view alone that we shall study machines.
 
 To be properly understood, it is necessary to recall briefly a few preliminary notions of Mechanics, and to determine clearly in what sense various terms in use in this science will be employed.
 
@@ -464,26 +469,28 @@ Since the consideration of these instantaneous forces is not necessary for what 
 \newpage
 % ----- Original Page 3 -----
 
+\noindent
 force shall therefore apply only to that which is analogous to weights, that is to say, to what in several cases is called pressure, tension, or traction. In this sense, a force can never sensibly change the direction or magnitude of a velocity without causing it to pass through all intermediate states, and without this change requiring an appreciable time.
 
 (3) Let us recall briefly what experience has taught concerning the dependence that exists between force and motion.
 
 All observations on motion concur in establishing the following laws:
 
-1°. A body cannot change its velocity in magnitude or in direction unless it is subjected to a force; this is what is called the law of inertia.
+1°. A body cannot change its velocity in magnitude or in direction unless it is subjected to a force; this is what is called the \textit{law of inertia}.
 
 2°. In order to produce upon the same body greater or lesser increases or decreases of velocity in equal times, by acting with constant forces directed in the sense of the velocity or in the directly opposite sense, these forces must be proportional to these increases or decreases of velocity; this is the law of proportionality between forces and variations of velocity.
 
 3°. If a body already possessing a velocity comes to be acted upon by a force, and if its motion is referred to three axes passing through the position it would have occupied if this force had not existed; the motion with respect to these axes, whose origin is movable, will be the same as if the body had had no velocity when the force began to act upon it, and the motion had thus been referred to fixed axes. This is the law of independence between acquired motion and the effect of forces.
 
-4°. To produce upon different bodies the same increase of velocity in a given time, forces of different intensities are required. These different intensities, which give rise in us to the idea of masses (*), are proportional to the weights of the bodies taken in the same place of
+4°. To produce upon different bodies the same increase of velocity in a given time, forces of different intensities are required. These different intensities, which give rise in us to the idea of masses (*), are proportional to the weights of the bodies taken in the same place on
 
 {\let\thefootnote\relax\footnotetext{(*) It is often said that mass is the quantity of matter of a body; but upon reflection, one immediately sees that as soon as bodies of different natures are involved, and volume can no longer be taken as a measure of mass, we have no other measure of this quantity than the force capable of producing the same accelerated motion.}}
 
 \newpage
 % ----- Original Page 4 -----
 
-earth; this is the law of proportionality between masses and weights
+\noindent
+the earth. This is the law of proportionality between masses and weights
 for the same place. Since, in the calculation of machines, one does not
 have to consider these weights at different places, one may, by virtue
 of this law, take weights as quantities proportional to masses.
@@ -492,10 +499,11 @@ of this law, take weights as quantities proportional to masses.
 material point is founded. It is easy to conclude from them, for motion
 in a straight line, that if one takes as the unit of force any weight,
 for example the kilogram, a body whose weight is $p$, being subjected
-to a force $F$, which acts with constant intensity during a time $t$
+to a force $F$, which acts with constant intensity for one second
 in the direction of motion, will acquire during that time a velocity
 equal to $\dfrac{F}{p} g$, designating by $g$ the increase of velocity
-of heavy bodies falling vertically during a time $t$, that is to say,
+% Both time intervals in this passage are printed as 1'' (one second).
+of heavy bodies falling vertically for one second, that is to say,
 that which the weight $p$ acting alone would produce on the body in
 question. If the force $F$ varies with time, the velocity will be given
 by the equation
@@ -534,6 +542,7 @@ tangent will have for expression
 designating 
 \newpage
 % ----- Original Page 5 -----
+\noindent
 by $s$ the arc described by the moving point; its normal
 component will have for expression
 \(
@@ -541,7 +550,7 @@ component will have for expression
 \)
 designating by $v$ the velocity and by $r$ the radius of curvature (*).
 
-The ratio $\frac{p}{g}$ is what is called the mass; it is ordinarily
+The ratio $\frac{p}{g}$ is what is called \textit{the mass}; it is ordinarily
 designated, for brevity, by $m$; but it has seemed to us that, in order
 to avoid the errors that might arise in applications from the use of
 the mass $m$, it was more suitable, in this work, to allow the weights
@@ -744,5 +753,1239 @@ means of forces, the connections which in fact modify the motion
 must, while it takes place, produce forces which combine with
 these weights so as to compel the points to deviate from the
 parabolic curves;
+
+\newpage
+% ----- Original Page 9 -----
+\noindent
+these forces due to the connections will here be, for example, the
+tensions or pressures of the rods which join certain points. It will
+be readily understood that if we knew these forces of connection,
+we should have only to combine them with the weights to obtain the
+forces which, acting alone, without the aid of any connection between
+the points, would produce in each of them, considered as entirely free,
+the motion which it actually takes, and consequently to obtain the
+motions themselves which follow from these resultant forces.
+
+We shall call \textit{given forces} those which, like the weights in
+the example we have just chosen, determine the motion and do not
+proceed from the connections. We shall call \textit{forces of
+connection} those which, like the tensions or pressures of the rods,
+arise from the connections themselves. Lastly, we shall designate
+as \textit{total forces} the resultants of these two systems of forces,
+which, without the aid of any connection, would produce in the points,
+now entirely free, the same motions as result from the given forces
+when the connections exist.
+
+We know from the Dynamics of a free material point that, knowing the
+total force which acts upon it, we may deduce therefrom the motion of
+the point. It is therefore the total forces that we must seek to
+determine. Let us examine what relations they may bear to the given
+forces.
+
+To this end, let us observe that if, while retaining the connections,
+we applied the total forces in place of the given forces, we should
+still have the same motion. For since these total forces are capable
+of producing, without the aid of the connections, precisely such
+motions as are compatible with them, we shall make no change in the
+motion by restoring the connections.
+
+Now, the total forces being merely the given forces to which we have
+added the forces of connection, the latter must be of such a nature
+as to make no change in the motion. They are therefore forces which
+cancel one another, that is to say, which could produce equilibrium
+with the aid of the connections. We may state this consequence in
+other terms by saying that the given forces and the total forces are
+equivalent. For in Statics we call two systems of forces equivalent
+when we may pass from the one to the other by adding forces in
+equilibrium.
+
+\newpage
+% ----- Original Page 10 -----
+This equivalence between the given forces and the total forces serves
+to express the relations from which we derive the unknown quantities
+in the problem of the motion of a system of material points. The whole
+is thus reduced to expressing by equations the conditions of equivalence
+between two systems of forces. To this end, let us first say something
+of the conditions of equilibrium, which we shall afterward easily
+transform into conditions of equivalence.
+
+% Article (8) begins here, although the printed table of contents gives p. 11.
+(8) It is well known that the whole of Statics, the object of which is
+to make known the relations that must subsist between forces in
+equilibrium, is contained in the principle of virtual velocities.
+As we are about to employ this principle, it is well to recall in
+what it consists, indicating how it is to be used.
+
+Let us first say what are called \textit{virtual velocities}.
+
+When movable points are subject to certain purely geometrical
+connections of position with one another, we call virtual velocities
+the infinitely small spaces which these points would traverse in
+the same time, in departing infinitely little from their positions
+and taking any one of the motions compatible with the state of
+connection. The name of velocity has been given to these infinitely
+small spaces, described in the same time, because they are proportional
+to the velocities which the points may take, these velocities being in
+fact only the ratios of the spaces to one and the same infinitely small
+time employed in traversing them. Virtual velocities, as we see, are
+purely geometrical quantities which depend solely upon the relations
+of position of the points. They concern only the geometrical study of
+machines and have nothing in common with the forces which produce the
+motion. It is for this reason that they are called \textit{virtual}.
+These virtual velocities, being infinitely small, enter into the
+calculation only by the ratios which they bear to one another.
+Hence we may employ at pleasure either the infinitely small arcs
+or the velocities with which we may suppose them to be traversed.
+For two points connected by a lever which can turn in all directions
+about a fixed point, the virtual velocities will be small arcs of
+curves directed perpendicularly to the arms of the lever and bearing
+to one another the ratio of the distances from the fixed point.
+
+In the very rare cases in which the conditions connecting the positions
+of the movable points constitute what we have called obligatory motions,
+so that the equations which must be satisfied by the
+
+\newpage
+% ----- Original Page 11 -----
+\noindent
+coordinates of the points are of such a nature that time enters into
+them, the virtual velocities are then the infinitely small spaces
+which the several points would describe in the same time if we caused
+them to quit their positions without in any way changing the state of
+connection as it was at a determinate instant. That is to say, we
+suppose, in contradiction to the conditions of the problem, that the
+obligatory motion is arrested from that instant onward, and that we
+have, so to speak, suspended time in the equations which expressed
+these motions. If, for example, we lay down as a condition that the
+axis about which a lever turns shall have a uniform motion of
+translation which can in no way be disturbed and is entirely
+obligatory, the virtual velocities, for a given position of this
+lever, will be the infinitely small spaces which the points of
+application of the forces would describe if we were to turn the lever
+infinitely little without allowing the fixed axis to continue its
+motion.
+
+Before coming to the principle of virtual velocities, let us further
+define what we shall call \textit{elementary virtual work}, a
+denomination which, for reasons we shall explain hereafter, we shall
+substitute for that of \textit{virtual moment}, hitherto employed.
+
+If a material point forming part of a system is subject to a force,
+let us conceive a virtual velocity for this point and resolve the
+force into two, the one acting along the same straight line as the
+virtual velocity, the other acting perpendicularly to it. Let us
+multiply the component in the direction of the virtual velocity by
+this same velocity. The infinitely small product thus obtained will
+be what certain geometers have designated as the \textit{virtual
+moment}, and what we shall call the \textit{elementary virtual work}.
+We may now state in what the principle of virtual velocities consists.
+
+(9) When forces applied to different material points connected
+together in any manner whatsoever cancel one another, or, in other
+words, are in equilibrium, let us form for all these forces the sum
+of the products which we have just named elementary virtual works,
+taking negatively those products for which the component acts in
+the direction opposite to that of the virtual velocity. This sum
+will always be zero, whatever virtual velocities we may have chosen.
+Conversely, if the sum of the elementary virtual works is zero
+for every possible choice of
+
+\newpage
+% ----- Original Page 12 -----
+\noindent
+virtual velocities, these forces will cancel one another.
+
+This principle furnishes as many equations as we can take different
+systems of virtual velocities. The number of these equations that
+are really distinct is equal to that of the coordinates or geometrical
+quantities which we should have to assign in order to fix the position
+of the system.
+
+This same principle applies as well to the conditions of equivalence
+as to those of equilibrium. Indeed, since we pass from one system of
+forces to another equivalent system by adding forces in equilibrium,
+and since the elementary virtual works due to these forces have a
+sum of zero, it follows that for two systems of forces to be equivalent
+the elementary virtual works must be equal on either side.
+
+(10) It is by means of this principle that we put all problems of
+motion into equations. For this purpose it suffices to set down the
+conditions of equivalence which follow from it for the two kinds of
+forces which we have called given forces and total forces. We derive
+as many equations as we can choose different systems of virtual
+velocities. And since it is proved that the number of these different
+systems is equal to that of the coordinates to be determined as
+functions of the time, it follows that we have as many equations as
+are necessary to reduce the problem to a question of analysis.
+
+(11) We shall not dwell upon the applications of this method. We
+shall merely choose, from among the equations which it furnishes,
+the one whose consideration is of the greatest use in the theory
+of machines. We mean the equation hitherto known under the
+denomination of the equation of living forces.
+
+To obtain this equation it suffices, in applying the principle of
+virtual velocities to the equivalence between the total forces
+and the given forces, to choose for the virtual velocities the
+infinitely small paths actually described in the motion which
+takes place by virtue of the given forces. It is clear that these
+small paths come quite within what we have called virtual velocities,
+since the motions actually produced are always compatible with the
+connections. It is only if we wished to consider obligatory motions
+that the actual velocities would cease to be virtual velocities,
+because the latter result from a fictitious motion in
+
+\newpage
+% ----- Original Page 13 -----
+\noindent
+contradiction to the data of the problem, as we have already said.
+But this circumstance in no way prevents us from always taking,
+without exception, the paths described in the actual motion for
+virtual velocities. To do so it will suffice to dispense with the
+consideration of obligatory motions by taking care not to neglect
+certain forces and certain initial velocities which take their place.
+There will then remain only connections for which we have to establish
+the equivalence between the total forces and the given forces, the
+latter necessarily including those which concur in producing the
+motions that we might, to a certain degree of approximation, have
+supposed obligatory. Thus the actual velocities are always virtual
+velocities proper for furnishing the equations of equivalence between
+the total forces and the given forces, provided we include among
+the latter all those which, together with the initial velocities,
+contribute to the motion, and without which the points would always
+remain at rest if they had not these initial velocities.
+
+(12) Let $e$ denote the arc described by a free movable point subject
+to a force which alone produces the motion of the point, that is to
+say, to what we have called the total force. From what we recalled
+in Article~(4), the component of this force in the direction of the
+tangent to the curve described has for its expression
+$\dfrac{p}{g}\dfrac{d^2e}{dt^2}$, denoting by $p$ the weight of this
+movable point. As we may take for the virtual velocity the small
+arc $de$ actually described by this point during the motion, the
+elementary virtual work of this total force will be expressed by
+\[
+\frac{p}{g}\frac{d^2e}{dt^2}\,de.
+\]
+This product must always be taken with the sign which it derives
+from the factors $de$ and $\dfrac{d^2e}{dt^2}$, for this sign will
+agree with that which we must choose in applying the principle of
+virtual velocities. Indeed, if the component
+$\dfrac{p}{g}\dfrac{d^2e}{dt^2}$ is directed oppositely to the arc
+$de$, it will at the same time be the case that $\dfrac{d^2e}{dt^2}$
+is of the opposite sign to $de$.
+
+We shall call this product simply \textit{elementary work}. It is
+natural, indeed, to suppress the word virtual, which in general
+was necessary only
+
+\newpage
+% ----- Original Page 14 -----
+\noindent
+to recall that the small arc $de$ might be taken in a motion which
+did not take place and was merely a geometrical conception, whereas
+in the present case this virtual arc becomes the very arc actually
+described.
+
+As the consideration of the total forces extends to all the material
+points of a system in motion, and that of the given forces often
+extends to only a part of these points, we shall denote by $s$ the
+arcs of curves described by the latter, to distinguish them from the
+arcs $e$ described by all the points in motion.
+
+Let us conceive each given force applied to a certain point of the
+system to be resolved into two, the one acting in the direction of
+the tangent to the curve described by this same point during the
+motion, the other in the direction of the normal. Let us denote the
+first component by $P$. Since $ds$ is the small arc described which
+we take for the virtual velocity, it follows that the elementary
+work due to each of these given forces will be the product $P\,ds$.
+In accordance with the principle of virtual velocities, we must
+distinguish those of the components $P$ which are directed oppositely
+to the arc $ds$ described, that is to say, those which proceed from
+forces whose directions make obtuse angles with the arcs, and take
+negatively the products $P\,ds$ which they furnish. Let us denote
+these components by $P'$ and the arcs described by the points to
+which they are applied by $s'$. The forces which thus make obtuse
+angles with the direction of the velocity, and which consequently
+produce negative elementary works $P'\,ds'$, are those which oppose
+the motion. We shall call them \textit{resistant forces}. The
+others, which make acute angles with the velocities and consequently
+produce positive elementary works $P\,ds$, are those which favor
+the motion. We shall call them \textit{driving forces}.
+
+(13) If we employ the sign $\Sigma$ to indicate any addition of
+like terms in the same equation, $\Sigma P\,ds-\Sigma P'\,ds'$
+will represent the sum of the elementary works of the given forces
+applied to different points of the system, and
+$\Sigma\dfrac{p}{g}\dfrac{d^2e}{dt^2}\,de$ will represent the
+analogous sum for the total forces applied to all the material
+points of the system. As these two kinds of forces are equivalent,
+we shall have, by virtue of the principle of virtual velocities,
+
+\newpage
+% ----- Original Page 15 -----
+\[
+\Sigma P\,ds-\Sigma P'\,ds'=\Sigma\frac{p}{g}\frac{d^2e}{dt^2}\,de,
+\]
+the sums $\Sigma P\,ds$ and $\Sigma P'\,ds'$ extending to all the
+forces which produce the motion with the aid of the connections.
+
+If we represent by $v$ the velocity $\dfrac{de}{dt}$ of each
+material point in motion, this equation becomes
+\[
+\Sigma P\,ds-\Sigma P'\,ds'=\Sigma\frac{p}{g}\,v\,dv.
+\]
+As it holds throughout the motion, and contains differential
+elements corresponding to the same increment $dt$ of the time,
+we may take the integral of its two members between any two instants
+whatsoever. If we denote by $v_0$ the velocity of any point of the
+system at the beginning of the time during which we wish to consider
+the motion, and by $v$ the velocity at the end of this same time,
+we shall have, on integrating,
+\[
+\Sigma\int P\,ds-\Sigma\int P'\,ds'
+=\Sigma\frac{pv^2}{2g}-\Sigma p\,\frac{v_0^2}{2g},
+\]
+the integrals of the first member extending to all the portions
+of the arcs $s$ described by the points during the time under
+consideration.
+
+Such is the formula known by the name of the \textit{equation of
+living forces}. It holds for the motion of every system of material
+points, provided we include among the given forces, of which $P$
+and $P'$ are the components, all those which contribute to the
+motion with the aid of the connections and the initial velocities.
+
+If we were to consider obligatory motions, taking account only of
+the given forces which must be joined to these obligatory motions,
+the equation of living forces would in general cease to hold. But
+there is nothing surprising in this, since in that case we do not
+introduce into it all the forces which ought to enter into it.
+
+(14) Geometers have given different names to quantities of the
+kind $\int P\,ds$. They have called them \textit{dynamic effect},
+\textit{mechanical power}, \textit{quantity of action}, and even
+simply \textit{force}, diverting this word from its ordinary
+meaning. We shall have continual occasion to make use of this
+quantity in questions relating to the effect of machines. It may
+be defined in the following manner.
+
+\newpage
+% ----- Original Page 16 -----
+If a point in motion is subject to a force, let us resolve this force
+into two, the one perpendicular to the curve described by the point,
+the other in the direction of this curve. Let us multiply the latter
+component by the differential of the arc traversed. The integral of
+the differential element formed by this product will be the quantity
+in question.
+
+If the component tangential to the curve is constant, the integral
+becomes the product of this component by the path traversed by the
+point to which it is applied. In every case it may always be
+assimilated to the product of a force by a length.
+
+If we conceive the path traversed to be laid off in a straight line
+upon an axis, and to serve as the abscissa of a curve whose ordinate
+is the component force $P$, the area comprised between this curve,
+the axis of abscissas and the two ordinates which correspond to
+the limits of the integral will be the value of this quantity.
+
+(15) It is well to remark that if $F$ is the force of which $P$
+is the component in the direction of the arc $ds$ described, and if
+$\delta$ is the angle which this force $F$ makes with the arc $ds$,
+we shall have $P=F\cos\delta$, and consequently
+$P\,ds=F\cos\delta\,ds$. But we may regard $\cos\delta\,ds$ as the
+projection of the arc $ds$ upon the direction of the force $F$.
+If we call this projection $df$, we shall have $P\,ds=F\,df$, and
+consequently $\int P\,ds=\int F\,df$. Thus we might as well define
+the quantity $\int P\,ds$ by means of $\int F\,df$, saying that it
+is the integral of the differential element obtained by multiplying
+a force acting upon a point in motion by the projection of the
+element of the curve described upon the direction of the force.
+This second manner of considering the quantity is in general less
+clear to the mind. We shall employ it only in the particular cases
+in which it offers some advantage in the calculation.
+
+(16) The denomination of \textit{quantity of action}, employed
+today by some geometers to designate the integral $\int P\,ds$,
+has the inconvenience of introducing the word action, which already
+has two meanings in Mechanics. It is often taken as synonymous with
+force when we speak of action and reaction. In the principle of
+least action it serves to designate the integral of the velocity
+multiplied by the differential of the arc traversed.
+
+The same inconvenience exists for the expression \textit{mechanical}
+
+\newpage
+% ----- Original Page 17 -----
+\noindent
+\textit{power}, in which the word power is diverted from its ordinary
+meaning.
+
+The denomination of \textit{dynamic effect} has the inconvenience
+of introducing the word effect, which we need in the theory of
+machines to indicate the mechanical operation for which a machine
+is intended.
+
+These various expressions, all rather vague, do not seem likely to
+come readily into general use. We shall propose the denomination
+of \textit{dynamical work}, or simply \textit{work}, for the quantity
+$\int P\,ds$ defined as we have just said. This name will occasion
+no confusion with any other denomination in Mechanics. It appears
+very well fitted to give a just idea of the thing, while retaining
+its common acceptation in the sense of physical work. Indeed, in
+this sense we attach to the word \textit{work} the idea of an
+effort exerted and a path traversed simultaneously. For we should
+not say that work is produced when there is merely a force applied
+to a motionless point, as in a machine in equilibrium. Neither
+should we apply the expression work to a displacement effected
+without overcoming any resistance. This name is therefore very
+well fitted to designate the union of these two elements, path
+and force~(*). We shall see, moreover, as we advance, that the
+properties of quantities such as $\int P\,ds$ afford still further
+reasons for designating them by the name of work.
+
+% "Force vive" retains the same name before and after Coriolis's
+% explicit change from the whole product to half the product.
+(17) As for the denomination of \textit{living force}, hitherto
+given to quantities of the form $\dfrac{p}{g}v^2$, that is to say,
+to the product of the mass by the square of the velocity, we shall
+retain it so as not to multiply new terms. Only, we shall apply
+this denomination to half of that product, so that the
+\textit{living force} will be the product of the mass by half the
+square of the velocity. This slight modification of the former
+usage will introduce greater simplicity into the statements of
+the principles which we have to give. As the factor
+% Printed Errata, p. 17, second line from the bottom of the text:
+% read v^2/(2g) for v^2/29.
+$\dfrac{v^2}{2g}$ is simply the height from which a heavy body
+would have to fall in a vacuum in order to acquire the velocity
+$v$, it is
+% The original footnote prints a lower-case p in p ds here.
+{\let\thefootnote\relax\footnotetext{(*) It was to accord with this
+denomination, which appears to us entirely
+suitable, that we have already named the product $p\,ds$
+\textit{elementary work}, for it is in fact the differential
+element of what we call work.}}
+
+\newpage
+% ----- Original Page 18 -----
+\noindent
+called the height due to the velocity $v$, so that the living force
+is the product of the weight by the height due to the velocity.
+We shall see hereafter what gave rise to the expression
+\textit{living force}. For the present it must be regarded merely
+as an abridged manner of designating this product of the weight
+by the height due to the velocity.
+
+(18) Let us take up again the equation previously found,
+\[
+\Sigma\int P\,ds-\Sigma\int P'\,ds'
+=\Sigma\frac{pv^2}{2g}-\Sigma\frac{pv_0^2}{2g}.
+\]
+Employing the denominations which we have just established, we
+may state it in the following manner. \textit{In every system
+of bodies in motion, the difference between the sum of the
+quantities of work due to the driving forces and the sum of the
+quantities of work due to the resistant forces during a certain
+time is equal to the variation of the sum of the living forces
+of all the masses of the system during the same time.}
+
+When we consider the motion between two instants at which the
+velocities were zero, that is to say, from the origin of the
+motion to its extinction, or between two instants at which the
+sums of the living forces have resumed the same values, as will
+be the case in particular whenever the velocities have again
+become the same, the second member of the above equation becomes
+zero, and we have
+\[
+\Sigma\int P\,ds=\Sigma\int P'\,ds',
+\]
+that is to say, \textit{the sum of the quantities of work due to
+the driving forces is equal, in this case, to the sum of the
+quantities of work due to the resistant forces.}
+
+This statement contains the most important principle of Mechanics.
+We may call it the \textit{principle of the transmission of work},
+because, in fact, when we consider the motion from the birth of
+the velocities to their extinction, the work produced by the driving
+forces, that is to say, by those which proceed from the motor, is
+found again in its entirety in that which is due to every kind of
+resistant force.
+
+(19) For brevity, let us agree once for all to designate as the
+\textit{first} instant and the \textit{last} instant those which
+limit the integrals $\int P\,ds$ and to which the velocities $v$
+and $v_0$ correspond, so that
+
+\newpage
+% ----- Original Page 19 -----
+\noindent
+it is always between the first and the last instant alone that the
+equation of living forces will apply. Let us also agree to designate
+as \textit{driving work} that which is due to the driving forces, and
+as \textit{resistant work} that which is due to the resistant forces.
+
+Let us consider the motion from a first instant at which the
+velocities are zero. The equation of living forces will become
+\[
+\Sigma\int P\,ds-\Sigma\int P'\,ds'=\Sigma\frac{pv^2}{2g}.
+\]
+The second member being necessarily positive, the driving work must
+exceed the resistant work when both are reckoned from the instant
+at which the motion began.
+
+If in this last equation we suppose that there are no resistant
+forces up to the last instant, or at least that they may be
+neglected, we find
+\[
+\Sigma\int P\,ds=\Sigma\frac{pv^2}{2g},
+\]
+which may be expressed by saying that \textit{when there are no
+resistant forces, the work produced by the driving forces, or the
+driving work, has for its measure the sum of the living forces of
+the system at the last instant.}
+
+If, on the contrary, we suppose that, the system being already in
+motion at the first instant, every driving force $P$ ceases to act,
+and that there remain only resistant forces $P'$, then, taking for
+the last instant that at which the velocities $v$ are annihilated,
+we shall have, on changing the signs of both members,
+% The numerator is partly effaced in the scan. Reading pv_0^2
+% follows from (18) and (20) with v = 0 and no driving work.
+\[
+\Sigma\int P'\,ds'=\Sigma\frac{pv_0^2}{2g}.
+\]
+We shall express this equation by saying that \textit{when there
+are only resistant forces, the resistant work which they must
+produce to annihilate the motion has for its measure the sum of
+the living forces which the system possessed at the first instant
+when these forces began to act.}
+
+(20) The general equation of living forces, namely,
+\[
+\Sigma\int P\,ds-\Sigma\int P'\,ds'
+=\Sigma\frac{pv^2}{2g}-\Sigma\frac{pv_0^2}{2g},
+\]
+supposes no continuity in the forces $P$ and $P'$. They may
+
+\newpage
+% ----- Original Page 20 -----
+\noindent
+pass abruptly from a finite value to zero and remain zero during
+a part of the motion, either together or separately. They may then
+reappear all at once and change their value suddenly, without
+passing through the intermediate degrees. None of this will prevent
+the equation from holding. The integrals $\int P\,ds$, $\int P'\,ds'$
+will always be calculated as one would calculate plane areas
+comprised between the axis of abscissas and different portions of
+discontinuous curves, each terminated at certain ordinates.
+
+(21) All that we have just said applies to a machine in motion in
+so far as we consider it, in the first instance, rationally, that
+is to say, in so far as we assimilate it to a system of material
+points connected together in any manner whatsoever.
+
+Henceforth we shall employ the denomination of \textit{machine}
+to designate the movable bodies to which we shall apply the equation
+of living forces. In this sense a single body in motion would be a
+machine just as much as a more complicated assemblage. In each
+particular case, once we know precisely of what bodies in motion the
+machine which we wish to consider is composed, it will suffice, in
+order to apply to it the principles previously established, to know
+clearly what masses must enter into the calculation of the living
+forces, and what driving and resistant forces must enter into that
+of the quantities of work. We shall give some explanations on this
+subject.
+
+First, as regards the living forces, care must be taken that the
+material points which we have considered as forming part of the
+machine at the first instant are the very same material points
+which form part of it at the last instant. The calculations of the
+different terms of the equation of living forces must apply to one
+and the same system, and in this sense one and the same system is
+the assemblage of the same material particles. We must follow them
+in their motion and take their velocities at the first and at the
+last instant. If, for example, a fluid in motion is among the bodies
+of the machine, in order to apply to it the equation of living
+forces, as we shall show may be done, we must include the same
+particles of fluid in the calculation of the living forces at the
+first and at the last instant, and not different particles, even
+though they should occupy the same place at these two instants.
+
+\newpage
+% ----- Original Page 21 -----
+As regards the forces, it must be remarked that the only ones which
+ought to enter into the first member of the equation of living
+forces are those due to the motor and to the resistances. We must
+by no means include those which result from the connections, that
+is to say, the actions and reactions which the bodies composing the
+machine exert upon one another. Only, we must take account of the
+friction produced by these actions and reactions, observing that
+each instance of friction between two bodies forming part of the
+machine introduces a force applied to each of the bodies in contact.
+If we introduced into the equation of living forces all the forces
+due to the connections, they would, with the exception of friction,
+give only quantities of work which would cancel one another at
+every instant, so that they would not appear in the calculation of
+the work which forms the first member of the equation of living
+forces. It is this which renders the equation so convenient in its
+applications.
+
+When we wish to suppose that a body at first comprised in the
+machine no longer forms part of it, it suffices to seek what forces
+it exerts upon the other bodies of the machine with which it is in
+contact, and to include these forces among those which must enter
+into the equation of living forces. Thus these same forces, which
+at first did not appear in it, or at least entered into it only on
+account of the double friction which they produce, afterwards appear
+in it when the body no longer forms part of the machine, and
+contribute to producing either driving work or resistant work.
+In this case, instead of attending to the two forces of friction
+on the two bodies in contact, we take account only of that which
+acts upon the body forming part of the machine.
+
+When, on the contrary, in applying the equation of living forces,
+we wish to dispense with the consideration of certain driving or
+resistant forces exerted by bodies, we have only to include these
+bodies in the machine. We have then to consider only the given forces
+applied to these bodies, without concerning ourselves with the actions
+which they exert upon the different parts of the machine. We need
+only take account of the friction resulting from these actions. In
+many cases, by thus being at liberty to go back a greater or lesser
+distance in the series of bodies which communicate their motion to
+one another, in order to choose those which form the limits of the
+
+\newpage
+% ----- Original Page 22 -----
+\noindent
+machine and receive the driving work or the resistant work, we
+simplify the equation of living forces and more readily perceive
+the useful consequences which may be deduced from it.
+
+(22) The machines which will more especially occupy us in the
+remainder of this work are those intended to communicate motion to
+tools which are continually to carry on some process of manufacture.
+We may apply the preceding principles to these machines, provided
+we conceive of the solid bodies as realizing perfectly certain
+geometrical connections. We shall therefore at first abide by this
+rational conception and, upon this hypothesis, establish the
+consequences of the preceding principles. We shall see hereafter
+how these consequences must be modified when we cease to regard
+bodies as invariable in form.
+
+In a machine which works continually, such as those by means of
+which falls of water or steam are employed in a manufacture, all the
+quantities $\int P\,ds$ continually increase with the time, except
+at certain instants when they may remain stationary should the
+forces $P$ be zero. It is clear that these integrals can never go
+on diminishing, since the elements $P\,ds$ are always taken
+positively. When there is periodicity in the phenomena of the
+motion, as ordinarily happens in machines whose motion continues
+indefinitely, the driving work due to a second period is added to
+that of a first, and so on. And as the work due to each of the
+periods is sensibly the same, since we admit that all the
+circumstances are nearly the same, it follows that the total
+driving work which must appear in the equation of living forces
+becomes sensibly proportional to the number of periods, that is to
+say, very nearly to the time during which we consider the motion.
+As for the sum of the living forces, it cannot increase indefinitely
+during this time, since experience proves that the velocities always
+have a maximum, which they even attain very soon. This maximum sum
+of the living forces is equal to the difference
+$\Sigma\int P\,ds-\Sigma\int P'\,ds'$, the integrals being taken
+over the time which the machine has required to acquire this
+maximum. This time is ordinarily only a few minutes. Thus the sum
+of the living forces, and with still
+
+\newpage
+% ----- Original Page 23 -----
+\noindent
+greater reason its variation in any time whatever,
+$\Sigma\dfrac{pv^2}{2g}-\Sigma\dfrac{pv_0^2}{2g}$, will have only
+a very small value in comparison with that of $\int P\,ds$ taken
+over a considerable interval of time, such as an hour or a day.
+It therefore follows from the equation
+\[
+\Sigma\int P\,ds-\Sigma\int P'\,ds'
+=\Sigma\frac{pv^2}{2g}-\Sigma\frac{pv_0^2}{2g}
+\]
+that the difference between driving work $\Sigma\int P\,ds$
+and resistant work $\Sigma\int P'\,ds'$ can be only very
+small in comparison with the value of these quantities.
+
+Thus, \textit{in every machine of the kind we are considering, in
+which the sum of the living forces admits of a maximum which it
+attains in a limited time, the driving work and the resistant work
+are sensibly equal when both are calculated for a time
+somewhat considerable in comparison with that which the machine
+requires to acquire its maximum velocity.} It is from this point
+of view, as we shall see more and more clearly, that the principle
+of the transmission of work finds continual application to machines
+intended to carry on various manufactures by means of continuous
+motors, such as falls of water, steam and animals.
+
+Although in all that we have just said we consider the bodies
+which enter into a machine in motion as unalterable in form, and
+thus form a rational conception of machines, nothing prevents our
+applying all the preceding principles to cases in which friction
+cannot be neglected. It suffices to consider friction as giving
+rise to forces directed tangentially to the bodies in contact,
+and to take account of the quantities of work which proceed from
+these forces. We shall see in the following chapter how, with the
+aid of some data furnished by experience, we may calculate these
+quantities of work. For the present it suffices to understand that
+the introduction of these forces among the given forces makes no
+change in the preceding principles.
+
+(23) If for a moment we conceive of machines in an entirely rational
+manner, abstracting from this friction, then, in all cases in which
+the resistant forces are exerted by bodies, we may present the
+preceding statements from a point of view calculated to bring out
+the fitness of the name
+
+\newpage
+% ----- Original Page 24 -----
+\noindent
+principle of the transmission of work, and at the same time to
+justify the name of living force which has been given to the
+product of the mass by half the square of the velocity. This we
+shall now show.
+
+If a resistant force is produced by the action of a body upon one
+of the points of the machine, this body will in its turn receive
+a pressure directed in the opposite sense. And as the body itself
+will in general also be movable, the force to which it is subject
+will give rise to a quantity of work. We shall see that this
+quantity, when we abstract from friction, is equal to the quantity
+of resistant work produced upon the machine.
+
+Let us first remark that the points of the system can receive
+resistant forces from the external points immediately in contact
+with them in only two ways. Either the two points which press upon
+or pull upon one another will be connected and will describe the
+same elementary path $ds'$, or the two points will not be connected,
+and the bodies of which they form part will slide one upon the
+other while pressing against one another, so that the elementary
+paths of the points in contact will not be the same. In both cases
+the force which acts upon the system will react with equal intensity
+upon the external body. In the first case, the points in contact
+describing at every instant the same elementary path $ds'$, it
+follows that the components of the forces in the direction of this
+path will be the same, with this difference only, that the one
+producing resistant work upon the machine, the other, which is
+opposed to it, will produce driving work upon the external body.
+Thus the resistant work $\int P'\,ds'$ will be equal to the driving
+work produced by the force which acts upon the external body. In
+the second case, the force which acts upon the machine and reacts
+in the opposite direction upon the external body with equal
+intensity will necessarily be normal to the two surfaces in contact,
+provided always that we neglect the friction between the surfaces.
+To calculate the work due to this force, let us employ the second
+expression which we have seen may be given to it, namely, the
+integral $\int F'\,df'$, denoting by $F'$ the force in its own
+direction, and by $df'$ the element of the path described, projected
+upon the direction of the force. The points in contact having, as
+is well known, equal velocities in the direction of the normal to
+the surfaces in contact, that is to say, in the direction of the
+force, the projections $df'$ upon the direction of this force of
+the arcs described during the time $dt$, being proportional to
+
+\newpage
+% ----- Original Page 25 -----
+\noindent
+these equal velocities, will also be equal. Hence the resistant
+work $\int F'\,df'$ due to the force $F'$ which acts upon the
+machine will be equal to the driving work produced upon the
+external body.
+
+We see, then, that while resistant work is produced upon a machine
+by means of the forces developed by certain bodies, these bodies
+receive an exactly equal driving work, provided we neglect
+friction. Thus in this case we may substitute for the resistant
+work of the machine the driving work produced upon the external
+bodies. Several of the preceding statements may accordingly be
+presented in other terms. Thus we may say \textit{that when we
+abstract from friction, the difference between the driving work
+which a system of bodies in motion receives and the driving work
+which these bodies produce upon bodies resisting this motion is
+equal to the variation of the sum of the living forces of the
+system, so that when this sum of the living forces has not changed,
+or when the variation may be neglected, all the driving work is
+transmitted to the points at which the resistant forces arise.}
+
+% Printed Errata for p. 25: read "où il a" for "où elle a".
+% The system is the subject of "began to act".
+\textit{We may also say that the driving work which a system already
+in motion can produce upon external bodies until this motion is
+annihilated has for its measure the sum of the living forces at
+the first instant when the system began to act.}
+
+These statements, presented in this manner on the supposition that
+it is bodies which produce the resistant forces, may with greater
+reason bear the title of principle of the transmission of work,
+which we have already given to the first interpretation of the
+equations that furnish them.
+
+(24) We may now explain whence comes the denomination of living
+force for the quantity $\dfrac{pv^2}{2g}$. To this end let us
+remark that the principle we have just stated, being applicable
+to every kind of system of points in motion, holds with still
+greater reason for a single movable material point. Thus we may
+say that, abstracting from friction, a body which has a velocity
+$v$ and a weight $p$ can produce a work equal to
+$\dfrac{pv^2}{2g}$ by acting upon other bodies until it has lost
+all its velocity. This quantity $\dfrac{pv^2}{2g}$ is therefore
+the measure of the greatest work which could be derived from
+the velocity of a material
+
+\newpage
+% ----- Original Page 26 -----
+\noindent
+point. It is therefore the available work. As the name of force
+was formerly given to what we here designate by work, we may
+understand how the name of \textit{living force} came to be given
+to what we might call \textit{available work or work possessed by
+a body}. We shall sometimes employ these expressions. Thus, when
+we speak of the work possessed by a body having a weight $p$ and a
+velocity $v$, we shall mean the quantity $\dfrac{pv^2}{2g}$. But
+most often we shall retain the old denomination of living force,
+in order to distinguish the work which may be derived from an
+acquired velocity from that which may be derived from compressed
+springs and from any other motor. As we have already said, we may
+replace $\dfrac{v^2}{2g}$ by the height $h$ due to the velocity
+$v$. The quantity $\dfrac{pv^2}{2g}$ then becomes $ph$, and the
+available work is equal to that due to the effort $p$ exerted
+upon a point in the direction of a path traversed whose length
+is equal to $h$.
+
+It is often said that $ph$ is the work necessary to raise a
+weight $p$ to the height $h$, but this is exact only in a certain
+sense. Indeed, if $\int P\,ds$ denotes the driving work produced
+to raise the weight $p$ to the height $h$, then, since the resistant
+work is $ph$, we shall have, by the equation of living forces,
+\[
+\int P\,ds-ph=\frac{pv^2}{2g}-p\,\frac{v_0^2}{2g}.
+\]
+% The original names v before v_0 here. Article (13) assigns v_0
+% to the first instant and v to the last.
+$v$ and $v_0$ are the velocities of the weight at the instants of
+departure and arrival. Now it is only when these velocities are
+equal that the driving work $\int P\,ds$ is equal to $ph$. It is
+therefore only with this restriction that we are to understand
+that $ph$, or $\dfrac{pv^2}{2g}$, is the work necessary to raise
+the weight $p$ in a vacuum to the height $h$ or $\dfrac{v^2}{2g}$.
+
+(25) It follows from what we have said thus far that what we have
+called \textit{work} is a quantity which cannot be increased by
+the employment of machines. These are intended to increase or
+diminish either the force or the path described, to divide them
+into several portions, to modify their positions and their
+directions, in a word, to change all that constitutes a force
+and a path, but without ever being able to increase the work.
+The portion of this
+
+\newpage
+% ----- Original Page 27 -----
+\noindent
+quantity which machines can reproduce differs the less from that
+which they have received, the less considerable the friction.
+If we supposed that machines could be constructed without friction,
+we might then say that work is a quantity which is never lost.
+
+In order readily to picture to ourselves the transmission of work
+in the motion of machines, we may compare it to that of a fluid
+which should spread through the bodies, passing from one to another
+by way of the points of contact, dividing into several currents
+when one body pushes several others, or uniting several currents
+when several bodies push a single one. This fluid might further
+accumulate in certain bodies and remain there in reserve until
+new contacts, or contacts admitting of a more considerable flow,
+caused a greater quantity of it to issue forth. This work held
+in reserve, which we here liken to a fluid, is what we have called
+\textit{living force}. It depends, as we know, upon the velocities
+which the bodies possess. Pursuing the same comparison, a machine,
+in the sense ordinarily given to this word, is an assemblage of
+bodies in motion disposed in such a manner as to form a kind of
+canal through which the work takes its course, to be transmitted
+as completely as possible to the points where it is needed. Once
+produced by the motor, the work passes successively from one body
+to another. It may accumulate, divide and reunite. We shall show
+further on that it is lost little by little through friction and
+the breaking of bodies, or else that it spreads through the earth,
+where it becomes insensible by extending indefinitely.
+
+(26) We shall now show that it follows from the properties of
+machines in relation to work that this quantity serves as the
+basis for the evaluation of motors in commerce, that it is work
+which we ought to seek to economize, and that it is to this same
+quantity that all questions of economy in the employment of
+motors principally relate.
+
+We produce nothing that we need except by displacing
+bodies or changing their form, which cannot be done at the surface
+of the earth without overcoming resistances and exerting certain
+efforts in the direction of the motion. It is therefore a
+
+\newpage
+% ----- Original Page 28 -----
+\noindent
+useful thing to have the faculty of thus producing displacement
+accompanied by force in the direction of the displacement, that is
+to say, the faculty of producing the quantity which we call
+\textit{work}. Whether we derive it from animals, from water or
+air in motion, from the combustion of coal, or from the fall of
+bodies, it is limited for each time and for each place. It cannot
+be created at will. Machines do no more than employ and economize
+work, without being able to increase it. Hence the faculty of
+producing it is sold, bought and economized like all useful things
+which do not exist in extreme abundance.
+
+If we had no machines at our disposal, two different displacements
+would be two things of distinct natures, admitting in general of
+no mathematical basis for their evaluation. It would be with these
+displacements as with many useful things whose values are not in
+general established by mathematical calculations. But machines,
+as we shall see, afford the means of establishing for displacements
+bases of evaluation analogous to those we have for quantities of
+one and the same material.
+
+When a machine which receives its driving forces from a certain
+motor is intended to produce a certain useful effect, it follows
+that the points which act upon the bodies to be displaced or
+altered in form receive resistant forces from these bodies.
+But these forces are in general not the only ones which produce
+the resistant work. Friction and various other resistances which
+we cannot get rid of add a resistant work to that which results
+from the useful effect. Nevertheless, as it is rationally possible
+to leave subsisting only those resistant forces which arise from
+the useful effect, or at least to diminish very considerably all
+the other forces in comparison with these, we may at first reason
+upon this hypothesis, just as we reason in the first instance
+upon machines by abstracting from friction. We shall easily see
+how the conclusions drawn from this first abstraction must be
+modified in practice. Let us suppose, then, for the present, that
+all the resistant work is produced by the useful effect alone.
+
+Let us observe that if we have the faculty of producing a
+displacement by exerting a certain effort, we may, by the aid of
+a machine which will suitably modify the motion and the forces,
+
+\newpage
+% ----- Original Page 29 -----
+\noindent
+apply this faculty to carrying on some manufacture, for example,
+to grinding wheat or twisting thread. Now it is clear that the
+grinding of each liter of wheat, or the spinning of each meter
+of the same thread, being in general attended by the same
+circumstances, will require that the points upon which the machine
+has acted shall have described the same path while receiving the
+same force. Thus this grinding or twisting of thread will always
+give rise to the production of the same quantity of what we have
+called \textit{resistant work}. Consequently, the number of liters
+of wheat ground or the number of meters of thread twisted by means
+of this faculty of motion will be proportional to the resistant work
+produced upon the machine by this grinding or spinning. Now, on
+the supposition which we have just made, that we might at first
+neglect the resistances foreign to the useful effect, this quantity
+of resistant work alone comprises the whole of that produced upon
+the machine. It follows that, taken for a time which is not very
+short, it is sensibly equal to the driving work. The latter will
+therefore also be proportional to the quantity of wheat ground or
+of thread twisted.
+
+If, then, we wish to compare two faculties of motion with one
+another, it will suffice to conceive that we have constructed
+machines by means of which we can thus apply these faculties to
+the same manufacture, for example, to grinding wheat. The number
+of liters of wheat which we shall be able to grind will likewise
+be sensibly proportional to the quantities of driving work produced
+upon these machines by means of these faculties of motion. But it
+is clear that the comparative value of the two grindings will be
+measured by the numbers of liters of wheat ground. And as these
+numbers are sensibly proportional to the quantities of driving work
+produced upon each machine, it follows that the two faculties of
+motion will have values proportional to these quantities of work
+which they can produce upon the machines.
+
+It is therefore owing to the facility which we have today, and
+shall have in an ever increasing degree, of constructing machines
+to which we may apply different faculties of motion, that is to
+say, different motors, and of executing with these machines the
+same kind of task, that we are thus able to compare these motors
+by the amounts of this same task which they can perform. The invention,
+improvement and multiplication of machines have
+
+\newpage
+% ----- Original Page 30 -----
+\noindent
+introduced this mode of evaluation and will bring it more and more
+into use, much as the invention and improvement of tools intended
+for dividing materials have introduced and brought into general use
+the measurement of their value in commerce by the geometrical
+quantity called \textit{volume}.
+
+(27) In this mode of comparing the value of faculties of motion
+we have supposed two things, $1^\circ$.~that in all machines
+the resistant work due to the useful effect to be produced is
+equal to the driving work, $2^\circ$.~that it costs nothing to
+procure machines and to maintain them.
+
+It is easy to see that these hypotheses are not absolutely
+necessary, and that the conclusions retain all their rigor if we
+admit only $1^\circ$.~that the resistant work due to the useful
+effect, instead of constituting the whole of the resistant work
+produced, bears a constant proportion to it, that is to say, that
+the losses of work due to friction and to every other cause are
+proportional to the driving work, $2^\circ$.~that the expenses of
+establishment and maintenance are likewise proportional to this
+same driving work. These proportions, though approaching nearer to
+reality, do not, however, generally hold in practice. Accordingly,
+the price paid for motors in commerce is not determined solely
+by the quantity of work which they can produce. Regard is had,
+besides, to the greater or lesser loss of work which will be due
+to friction and to resistances foreign to the task to be performed
+in the machines which must be employed, and account is taken of
+the expense necessary for the establishment of these machines.
+But it is always indispensable to begin by calculating the driving
+work which can be produced. This is the abstract measure from
+which we set out, making in it the modifications required by each
+particular circumstance.
+
+(28) It is with work, in the evaluation of motors, as with several
+elements of geometrical measurement which also presuppose
+abstractions. In practice they yield only approximations.
+
+For example, when we establish the value of certain bodies by
+measuring their volumes, as we do for stone and timber, we assume
+that from a body which has a volume of two units we can make two
+unit volumes. Now, in order to realize this conception, one must
+saw or cut this body, and lose a part of it in the
+
+\newpage
+% ----- Original Page 31 -----
+\noindent
+operation. As this loss is not in proportion to the volume, the
+geometrical ratio no longer holds strictly for the valuation in money.
+
+In this respect the analogy is complete between volume in the
+valuation of certain bodies and work in the valuation of motors.
+The losses of work due to friction in machines correspond to the
+losses of matter due to division. As for the machines which would
+be necessary to apply different motors to the manufacture of
+different quantities of the same kind of article, and thus to
+compare these motors by the work they can produce, the expense
+of setting up and maintaining these machines corresponds likewise
+to what it would cost in labor, tools, or machines to effect those
+divisions of matter which would reduce the different volumes to
+unit volumes serving for comparison.
+
+Thus work, as we have defined it, calculated for all the forces
+which a motor develops, plays the same part in the commercial
+valuation of motors as volume does in the valuation of certain
+materials.
+
+One may already perceive how necessary the study of this quantity
+is to the theory of machines and motors. What we shall say in
+the remainder of this work will carry complete conviction on this
+point.
+
+(29) It will be well to answer here an objection sometimes raised
+to measuring the value of a displacement by work as we have
+defined it. It is said that time also enters into the value of
+the displacement, and that the latter ought not to be considered
+independently of the greater or less promptitude with which it
+is effected. Doubtless, in many cases, it is more or less useful
+that a certain mechanical effect, that is to say, a certain
+displacement, should be produced more or less promptly. But this
+kind of utility is one of those which admit of no fixed measure.
+In making a purchase one consults one's own convenience in this
+respect as in many others, without calculation having any hold
+upon these circumstances which affect the value. Two similar
+displacements, such as the transport of two burdens, effected in
+different times, are two useful things of distinct natures which,
+as regards time, admit of no geometrical comparison. Let us
+observe, moreover, that when it is a question of effecting by
+means of a machine a certain number
+
+\newpage
+% ----- Original Page 32 -----
+\noindent
+of similar displacements, as in many cases it costs no more to
+effect them simultaneously than successively, time cannot enter
+as an element into the value of the quantities of displacement
+effected. Suppose, for example, that it is proposed to employ
+ten men in raising burdens. Should one afterwards wish to raise
+them more promptly, one can always employ twenty men at once,
+and the same effect will be produced in half the time without
+costing any more days' labor. As this saving of time may thus
+be obtained at pleasure, it cannot in general command a price.
+Suppose again that we consider a steam engine intended for
+rolling iron. If it is to our interest to produce a great deal
+of iron in a day, nothing will prevent our employing two similar
+engines at once. Then, without expending any more coal for a
+given weight of iron, we shall produce in one day with two engines
+what a single one produced in two days. Since we have it in our
+power to shorten the time required for a given manufacture
+without any very sensible difference in the expense, time is
+not in general an element which can enter into the estimation
+of the value of a displacement, or, if it can sometimes enter
+into it, this is quite apart from the work.
+
+The distinction between time and work in the valuation of motors
+is precisely like that which must be made, in the purchase of
+certain materials, between the quantity bought and the time
+which will be taken to deliver it. Though it is often very
+useful that the delivery of a commodity supplied by degrees,
+at so much a day, should be completed in eight days instead of
+a month, the quantity of this commodity nevertheless always
+forms the principal element of the bargain, and the one which
+could not be omitted from the contract of sale.
+
+(30) The name of \textit{work} which we have adopted seems to
+us very well suited to convey a just idea of the quantity it
+serves to designate. In speaking of the work which a horse
+produces in a day, one will readily remember that it is the
+effort with which he can draw in the direction of the path
+multiplied by the length of that path, or, more generally, that
+it is the integral of the product of this effort by the element
+of the path. When we say that the steam furnished by one kilogram
+
+\newpage
+% ----- Original Page 33 -----
+\noindent
+of coal produces a certain quantity of work, one will readily
+conceive that this quantity is the pressure exerted upon the
+piston, multiplied by the distance it traverses, or integrated
+with respect to that distance.
+
+The expressions \textit{driving work}, \textit{resistant work},
+\textit{useful work}, and \textit{lost work}, which comprise
+all the distinctions to be made in the use of this word in the
+theory of machines, will be clear and easy to employ.
+
+(31) Work having for its element the product of an infinitely
+small length of path by a force acting in the direction of the
+path, its natural unit would be the work resulting from the
+unit of force, or the kilogram, exerted in the direction of the
+path upon a point which describes the unit of length, or the
+meter. But for the most ordinary motors, such as falls of water,
+animals, and steam, the numbers of these units produced in a
+short time would be too considerable and would render statements
+cumbersome. It has therefore been generally agreed to take for
+the unit the work resulting from a force of \textit{a thousand
+kilograms} exerted upon a point which traverses \textit{one
+meter} in the direction of this force. This unit seems the most
+convenient, inasmuch as it is small enough to dispense with
+the frequent use of fractions, and yet large enough for us never
+to have occasion to state excessively large numbers. The work
+a man produces in a day is expressed by hundreds of these units,
+that of a horse by thousands, and that of steam engines and falls
+of water, likewise in a day, ordinarily by hundreds of thousands.
+These numbers are not so considerable as to be beyond the limits
+of ordinary usage.
+
+It would be desirable to adopt a name for this unit of work.
+Some mechanicians have proposed to call it the \textit{dynamie}.
+If we are thus to take a name derived from the Greek, we ought
+to retain in it something of the roots of the words for force
+and path. With this in view we would propose the expression
+\textit{dynamode}, which we shall employ in the remainder of
+this work~(*).
+{\let\thefootnote\relax\footnotetext{(*) M.~Hachette, who may
+be regarded as an authority on this subject, intends to adopt
+this denomination in the first edition of his \textit{Treatise
+on Machines}.}}
+
+\newpage
+% ----- Original Page 34 -----
+We shall return further on to the proposal made by some men of
+science to give the name of \textit{dyname} to another kind of
+unit, for continuous sources of work.
+
+(32) It is very important not to lose sight of the fact that, if
+the product of a force by a length of path is to correspond to
+the quantity which we call \textit{work}, the force must be
+estimated in the direction of the path. In this connection we
+shall remark that in certain works containing tables of the
+quantities of work which men and horses can produce in a day
+under different circumstances, there have been included in
+these tables the distances a man or a horse can travel in
+carrying or drawing different burdens over different kinds
+of roads. The product of the distance by the burden has been
+entered in the same column as the quantities of work and given
+the same name. It is doubtless useful to record various results
+respecting the horizontal transport of burdens also, but we
+must not designate the product of the distance by the weight
+transported by the same name as we give to the product we
+call \textit{work}. I think we ought not even to give the
+first product a name.
+
+In the first place, to include under one denomination work
+and the product of a length of path by a force perpendicular
+to it, there would have to be a kind of equivalence between
+these two quantities, so that one might be transformed into
+the other. Now this is not the case. The same work may be
+accompanied by a greater or less force perpendicular to the
+path. Thus, with the same force of traction, a horse can draw
+horizontally anything from a light carriage to a boat of
+enormous weight. The faculty of displacing a body while it is
+subject to a force perpendicular to the path it describes
+cannot give rise to work which depends in any manner upon
+the product of the length of the path by a normal force.
+Conversely, a given quantity of work cannot give rise to a
+path and a normal force whose product bears a determinate
+ratio to this work. There is no necessary relation between
+these two kinds of product. In general the one gives no
+indication of what the other will be. We must therefore
+not designate them by the same name.
+
+It would likewise be an error to give a name to the product
+
+\newpage
+% ----- Original Page 35 -----
+\noindent
+of a length of path by a normal force, since the two factors
+of this product cannot be exchanged one for the other by means
+of machines, as happens in the case of work, and since two
+equal products in this sense do not in general apply to things
+which have any sort of equivalence. If in some particular
+circumstance this appears to be the case, it is because the
+force in the direction of the path, being sometimes a kind
+of friction, happens to be very nearly proportional to a
+pressure perpendicular to it, and the work then becomes
+proportional also to the product of the length of the path by
+this normal pressure. As the two elements of work may be
+exchanged one for the other, the same may in this case be
+done with the two elements of the other product, but this
+would be solely by reason of that proportionality. As soon as
+it ceases to hold, we can no longer compare two products of
+lengths of path by forces perpendicular to them. For example,
+in the case of draught by horses upon roads of the same kind,
+there is very nearly proportionality between the weights and
+the force of traction, that is to say, the number of horses to
+be employed. And as almost all burdens can be divided and
+carried on several vehicles, it follows that it costs very
+nearly as many days' labor of a horse to transport a certain
+quantity of goods a certain distance as to transport half the
+quantity twice the distance. Hence we may regard the expense
+of transport on a given kind of road as approximately
+proportional to the products of the weights transported by
+the distances traversed. But this proportionality depends on
+our being able to regard the number of horses, or the force
+of traction in the direction of the path, as proportional to
+the weight of the materials, which supposes that we consider
+only one and the same road. As soon as the condition of the
+road changes, we must change the basis of valuation precisely
+in the ratio of the quantity we call \textit{work}, and come
+back to taking this quantity alone for the valuation of
+transport. Thus, when the carrier charges 10 francs for
+transporting 1000 kilograms a distance of 10 leagues on
+certain roads, he will charge 20 francs, all other things
+being equal, if the bad state of the roads requires twice the
+work of the horses. It will therefore always be work, as we
+have defined it, that forms the true basis of these estimates.
+
 
 \end{document}
