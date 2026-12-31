@@ -77,6 +77,14 @@ TO SERVE AS AN INTRODUCTION TO THE SPECIAL STUDY OF MACHINES}
     \PackageError{Coriolis}{Expected printed page #1, found \thepage}{Check page numbering.}%
   \fi}
 \DeclareMathSizes{9.5}{10}{7}{5}
+% The synopsis belongs to the chapter heading, above the first numbered article.
+\newcommand{\chaptersynopsis}[1]{%
+  \par\begingroup
+  \fontsize{9.25}{12.2}\selectfont\bfseries
+  \setlength{\leftskip}{20pt}\setlength{\rightskip}{20pt}%
+  \setlength{\emergencystretch}{12pt}%
+  \noindent #1\par
+  \endgroup}
 \begin{document}
 \frontmatter
 \pagenumbering{Alph}
@@ -85,28 +93,34 @@ TO SERVE AS AN INTRODUCTION TO THE SPECIAL STUDY OF MACHINES}
 % Gallica leaves, the half-title and the full title. The repeated title is
 % consolidated on leaf A. The original Notice still begins on scan leaf 5.
 \begingroup
-\definecolor{editionink}{HTML}{204E52}
-\definecolor{editionrule}{HTML}{95ACAA}
 \setlength{\parindent}{14pt}
 \setlength{\emergencystretch}{10pt}
-\newcommand{\edlabel}[1]{{\color{editionink}\sffamily\bfseries\fontsize{8.8}{10}\selectfont #1}}
-\newcommand{\edrule}{\noindent{\color{editionrule}\rule{\linewidth}{.42pt}}\par}
+\newcommand{\edlabel}[1]{{\color{black}\sffamily\bfseries\fontsize{8.8}{10}\selectfont #1}}
+\newcommand{\edrule}{\noindent{\color{black}\rule{\linewidth}{.42pt}}\par}
 \newcommand{\edhead}[2]{\noindent\edlabel{#1}\hfill\edlabel{#2}\par\vspace{-3pt}\edrule\vspace{9pt}}
-\newcommand{\edextract}[2]{\par\medskip\begingroup
-  \parindent=0pt\parskip=2pt\fontsize{10}{12.3}\selectfont\raggedright
-  \leftskip=14pt\relax
-  \edlabel{#1}\par\nobreak #2\par\endgroup\medskip}
+% A single rule spans the timestamp, the speakers and any list in the excerpt.
+\newcommand{\edextract}[2]{%
+  \par\addvspace{9pt}%
+  \noindent\hspace*{6pt}%
+  \hbox{\color{black!55}\vrule width 1.7pt\hskip 11pt\color{black}%
+    \begin{minipage}{\dimexpr\linewidth-28pt\relax}
+      \fontsize{10}{12.3}\selectfont\raggedright
+      \setlength{\parskip}{2pt}%
+      \edlabel{#1}\par\smallskip
+      #2\par
+    \end{minipage}}%
+  \par\addvspace{9pt}}
 \newcommand{\edpage}[1]{\hyperlink{page.#1}{#1}}
 
 \checkleaf{1}
 \thispagestyle{empty}
 \pdfbookmark[0]{English translation and title page}{english}
 \begin{center}
-{\color{editionink}\large\scshape Gaspard-Gustave de Coriolis}\par
+{\color{black}\large\scshape Gaspard-Gustave de Coriolis}\par
 \vspace{3pt}
 {\itshape Engineer of Bridges and Roads}\par
 \vspace{24pt}
-{\color{editionink}\rule{38pt}{.7pt}}\par
+{\color{black}\rule{38pt}{.7pt}}\par
 \vspace{17pt}
 {\fontsize{24}{29}\selectfont On the Calculation of the\\
 \textit{Effect of Machines}\par}
@@ -121,7 +135,7 @@ and on Their Evaluation,\par}
 to Serve as an Introduction to the\\
 Special Study of Machines\par}
 \vspace{15pt}
-{\color{editionink}\rule{38pt}{.7pt}}\par
+{\color{black}\rule{38pt}{.7pt}}\par
 \vspace{14pt}
 {\scshape Paris, 1829}\par
 \smallskip
@@ -133,7 +147,7 @@ and of Mines, Quai des Augustins, No.\ 41.\par}
 \medskip
 {\large Samantha White and Rheon (ChatGPT)}\par
 \smallskip
-\textit{First complete draft, December 30, 2026}\par
+\textit{December 30, 2026}\par
 \end{center}
 \vfill
 \edrule
@@ -523,8 +537,8 @@ and which may be passed over if one wishes.
 
 \vspace{4mm}
 
-\noindent
-Review of the Preliminaries of Dynamics. — Equation of \textit{living forces}. — Principle derived from it for Machines considered from a rational point of view. — Definition of Work as a quantity. — How Work serves to measure the value of a faculty of motion or of a motor. — On the Unit of work. — Distinction between Work and the horizontal transport of burdens.
+\chaptersynopsis{%
+Review of the Preliminaries of Dynamics. — Equation of \textit{living forces}. — Principle derived from it for Machines considered from a rational point of view. — Definition of Work as a quantity. — How Work serves to measure the value of a faculty of motion or of a motor. — On the Unit of work. — Distinction between Work and the horizontal transport of burdens.}
 
 \vspace{6mm}
 
@@ -2112,7 +2126,7 @@ have defined it, that forms the true basis of these estimates.
 
 \vspace{4mm}
 
-\noindent
+\chaptersynopsis{%
 On the Calculation of Work for Weights. For Mutual Actions.
 On Stiffness and its Influence upon the Distribution of Work
 in Slow Compressions. On the Work produced by the Expansion
@@ -2121,7 +2135,7 @@ is obtained from Steam with a given Quantity of Heat. On the
 Work transmitted by a Fluid Current to a Movable Canal and
 a Movable Plane. On the Work due to Friction. On the Calculation
 of Living Forces. The Principle of the Transmission of Work
-still holds for certain Relative Motions.
+still holds for certain Relative Motions.}
 
 \vspace{6mm}
 
@@ -4924,7 +4938,7 @@ of the annual motion.
 
 \vspace{4mm}
 
-\noindent
+\chaptersynopsis{%
 How Solid Bodies are to be considered when subjected to forces capable of
 altering their forms, and how the principle of the transmission of work is
 to be understood when account is taken of these changes of form.
@@ -4940,7 +4954,7 @@ Application to the flow of water through a small orifice. On the Work
 transmitted to a movable vessel into which a fluid vein enters. How the
 principle of the transmission of Work extends to the motion of elastic
 fluids. Application to the flow of gases. Work required by Blowing Machines.
-On the Work produced by the wind upon a movable plane.
+On the Work produced by the wind upon a movable plane.}
 
 \vspace{6mm}
 
@@ -8038,7 +8052,7 @@ of a windmill sail.
 
 \vspace{4mm}
 
-\noindent
+\chaptersynopsis{%
 Distinction between the Parts which compose Machines intended to
 produce a Continuous Effect. Theory of Flywheels. On the Means of
 collecting from Motors the Work which they place at our Disposal,
@@ -8054,7 +8068,7 @@ how they may be produced with a greater or less Expenditure of Work.
 Distinction between the Losses which relate to these Effects and
 those which do not. On the Means of evaluating by Experiment the
 Quantities of Work required by the different Useful Effects.
-Approximate Numbers for some of these Quantities.
+Approximate Numbers for some of these Quantities.}
 
 \vspace{6mm}
 
