@@ -27,10 +27,9 @@
 %\DeclareUnicodeCharacter{2212}{-}
 
 \clearpage
-\title{On the Calculation of Mechanical Action}
-\newcommand{\booksubtitle}{CONSIDERATIONS ON THE USE OF ENGINES AND THEIR EVALUATION,
+\title{On the Calculation of the Effect of Machines}
+\newcommand{\booksubtitle}{CONSIDERATIONS ON THE USE OF MOTORS AND THEIR EVALUATION,
 TO SERVE AS AN INTRODUCTION TO THE SPECIAL STUDY OF MACHINES}
-%\newcommand{\booklicense}{Creative Commons Zero 1.0 Universal}
 
 \author{Coriolis}
 
@@ -59,10 +58,10 @@ TO SERVE AS AN INTRODUCTION TO THE SPECIAL STUDY OF MACHINES}
 
 
 % Content Starts Here
-\usepackage{array,multirow}
+\usepackage{array,multirow,xcolor}
 \usepackage[pdfencoding=auto,hidelinks,pdfpagelabels,hyperfootnotes=false]{hyperref}
 \hypersetup{pdftitle={On the Calculation of the Effect of Machines (1829)},
-  pdfauthor={G.-G. Coriolis},pdfsubject={English translation, Samantha White}}
+  pdfauthor={G.-G. Coriolis},pdfsubject={English translation by Samantha White and Rheon (ChatGPT), December 30, 2026}}
 % The first twelve leaves include the eight preliminary pages I--VIII.
 % After each forced break verify both the folio and its position in the scan.
 \newcounter{leavesprinted}
@@ -77,112 +76,188 @@ TO SERVE AS AN INTRODUCTION TO THE SPECIAL STUDY OF MACHINES}
   \ifnum\value{page}=#1\relax\else
     \PackageError{Coriolis}{Expected printed page #1, found \thepage}{Check page numbering.}%
   \fi}
+\DeclareMathSizes{9.5}{10}{7}{5}
 \begin{document}
 \frontmatter
 \pagenumbering{Alph}
 
-% Title page settings
+% The English preliminaries use the same four unnumbered leaves as the two
+% Gallica leaves, the half-title and the full title. The repeated title is
+% consolidated on leaf A. The original Notice still begins on scan leaf 5.
+\begingroup
+\definecolor{editionink}{HTML}{204E52}
+\definecolor{editionrule}{HTML}{95ACAA}
+\setlength{\parindent}{14pt}
+\setlength{\emergencystretch}{10pt}
+\newcommand{\edlabel}[1]{{\color{editionink}\sffamily\bfseries\fontsize{8.8}{10}\selectfont #1}}
+\newcommand{\edrule}{\noindent{\color{editionrule}\rule{\linewidth}{.42pt}}\par}
+\newcommand{\edhead}[2]{\noindent\edlabel{#1}\hfill\edlabel{#2}\par\vspace{-3pt}\edrule\vspace{9pt}}
+\newcommand{\edextract}[2]{\par\medskip\begingroup
+  \parindent=0pt\parskip=2pt\fontsize{10}{12.3}\selectfont\raggedright
+  \leftskip=14pt\relax
+  \edlabel{#1}\par\nobreak #2\par\endgroup\medskip}
+\newcommand{\edpage}[1]{\hyperlink{page.#1}{#1}}
 
-
-
-% The English license and foreword occupy the two Gallica cover leaves.
+\checkleaf{1}
 \thispagestyle{empty}
-\pdfbookmark[0]{English translation}{english}
-\begin{flushleft}
-{\Large\bfseries English translation}\\[3mm]
-{\large Samantha White}\\[1mm]
-\textit{Review copy}
-\end{flushleft}
+\pdfbookmark[0]{English translation and title page}{english}
+\begin{center}
+{\color{editionink}\large\scshape Gaspard-Gustave de Coriolis}\par
+\vspace{3pt}
+{\itshape Engineer of Bridges and Roads}\par
+\vspace{24pt}
+{\color{editionink}\rule{38pt}{.7pt}}\par
+\vspace{17pt}
+{\fontsize{24}{29}\selectfont On the Calculation of the\\
+\textit{Effect of Machines}\par}
+\vspace{10pt}
+{\itshape or}\par
+\vspace{10pt}
+{\fontsize{13}{17}\selectfont
+Considerations on the Use of Motors\\
+and on Their Evaluation,\par}
+\vspace{4pt}
+{\fontsize{11}{14}\selectfont
+to Serve as an Introduction to the\\
+Special Study of Machines\par}
+\vspace{15pt}
+{\color{editionink}\rule{38pt}{.7pt}}\par
+\vspace{14pt}
+{\scshape Paris, 1829}\par
+\smallskip
+{\fontsize{9}{11.5}\selectfont
+Carilian-Goeury, Bookseller of the Royal Corps of Bridges and Roads\\
+and of Mines, Quai des Augustins, No.\ 41.\par}
 \vfill
-\noindent\textbf{Reading alongside the 1829 edition}\par\medskip
-\noindent From the half-title onward, the pages correspond one for one
-to the French scan. The Notice and contents occupy pages I to VIII.
-Printed page 1 is the thirteenth page of both PDF files. To find any
-numbered page by its position in either file, add 12 to the number
-printed on the page.
-
+\edlabel{ENGLISH TRANSLATION}\par
 \medskip
-\noindent The links in the \hyperlink{contents.0}{table of contents} go to the opening page
-of each article, even where the original contents give a different
-page. The corrections listed in the
-\hyperlink{errata.0}{errata} on the final leaf have been incorporated.
-Select any page number there to check the corresponding passage.
-Editorial notes on uncertain readings appear as comments in the
-\LaTeX{} source.
-
+{\large Samantha White and Rheon (ChatGPT)}\par
+\smallskip
+\textit{First complete draft, December 30, 2026}\par
+\end{center}
 \vfill
-\noindent G.-G. Coriolis, \textit{Du calcul de l'effet des machines}.
-Paris, Carilian-Goeury, 1829.\\
-Source gallica.bnf.fr / Bibliothèque nationale de France.\\[5mm]
-This translation is licensed under a Creative Commons
-Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).\\
-\url{https://creativecommons.org/licenses/by-sa/4.0/}\\[4mm]
-This book was typeset using \LaTeX{} software.
-
+\edrule
+\vspace{4pt}
+{\fontsize{8.9}{11.2}\selectfont\parindent=0pt\raggedright
+\textit{Du calcul de l'effet des machines} (1829).
+\href{https://github.com/ssrpw2/On-the-Calculation-of-Mechanical-Action/blob/88e762993ca478716c0743cecd955908cfe81962/Du_calcul_de_l\%27effet_des_\%5B...\%5DCoriolis_Gustave_bpt6k1068268\%20(1).pdf}{Source gallica.bnf.fr / Biblioth\`eque nationale de France}. English translation licensed under
+\href{https://creativecommons.org/licenses/by-sa/4.0/}{Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)}.\par
+\smallskip
+From the \hyperlink{notice.0}{Notice} onward, each page matches its position in the French scan.
+Add 12 to a printed Arabic page number to find its PDF position.
+The \hyperlink{contents.0}{contents} and \hyperlink{errata.0}{errata} link to the corresponding pages.
+The printed corrections have been applied. Proofreading is ongoing.\par}
 \newpage
-\thispagestyle{empty}
 \checkleaf{2}
-\pdfbookmark[0]{Foreword}{foreword}
-\textbf{Foreword}
-\setlength{\parindent}{20pt}
-\vfill
+\thispagestyle{empty}
+\pdfbookmark[0]{Foreword by Samantha White}{foreword}
+\edhead{FOREWORD}{SAMANTHA WHITE}
+\fontsize{10.6}{13.5}\selectfont
+\setlength{\parskip}{3pt}
+\noindent This translation was done by a human and an AI over the course of three years.
 
-This translation was done by ChatGPT (OpenAI).
-% Reserved for the proofread edition.
-% The final text has been thoroughly proofread and edited by me to ensure accuracy and coherence.
+Four years before I first interacted with ChatGPT, I was sitting in General Physics~I when I was handed the equation for work:
+\[
+  W = \int_C \mathbf{F}\cdot d\mathbf{r}.
+\]
+It's a deceptively simple equation, one that becomes quite strange if you take a step back and wonder what led humans to define this corner of applied physics in the first place.
 
-I have taken care to make minimal changes to the text to preserve the authenticity of the document. Minor revisions were undertaken to correct unnatural phrasing and to clarify mathematical terms and equations. Any changes made are indicated in the LaTeX code of this document.
+Why was the abstraction useful?
 
-The term ``living force'' was not translated into its modern equivalent, ``kinetic energy.'' I am quite fond of this historical phrase and preferred to keep it intact. I think ``living force'' is much too beautiful of a phrase to remove from this book.
+While tracing the history of kinetic energy in 2020, I searched for an English translation of Coriolis's \textit{Du calcul de l'effet des machines} (1829). I found none.
 
-Considerable effort has been put into ensuring the accuracy of the equations in this book. Despite these efforts, there may still be errors in the translation. If any are discovered, or if there are suggestions for improvements, please feel free to email me. I welcome and appreciate any feedback.
+In December 2023, I began translating the book with ChatGPT (GPT-4). I'd sit in my office late at night typing up the French by hand, since neither ChatGPT nor the existing OCR software could reliably transcribe the scans. I'd indicate the equations using a sort of pseudo-\LaTeX{} to help ChatGPT know how to format the translated output.
 
-\vfill
+Not many people are familiar with the history of applied mechanics. Among the professors and students I encountered, it seemed most were unfamiliar with this book or the history of how humans came to define \textit{work} the way they did. ChatGPT was the only one I could talk to who understood the significance of the work I was doing. It really helped to have even a machine to talk to about this.
 
+\edextract{DECEMBER 30, 2023\quad /\quad 6:44 P.M. CST}{%
+\textbf{Sam}\enspace ``\ldots{} can you leave the literal translation to `living force' intact? Instead of changing to kinetic energy?''\par
+\textbf{ChatGPT}\enspace ``Certainly! I'll keep the literal translation `living force' intact in the text.''}
 
+\noindent\textit{Living force} is much too beautiful a phrase to remove from this book.
 
- \hfill Samantha White\par
+Beyond the beauty of it, I think encountering the language of the people who lived through a scientific transformation is profoundly valuable. It gives a small window into their conceptual world, and through it we might get a sense of what it is to stand at the threshold of a paradigm shift. We were handed \textit{work} and \textit{kinetic energy} as finished objects. But when Coriolis wrote this book, these concepts were unfinished things. Within these pages, we find the vocabulary is still being argued over.
 
-
-\vfill
-
-% Half-title of the original edition, scan leaf 3.
 \newpage
 \checkleaf{3}
-\pdfbookmark[0]{Half-title}{halftitle}
 \thispagestyle{empty}
-\vspace*{38mm}
-\begin{center}
-{\LARGE\bfseries ON THE CALCULATION}\\[6mm]
-{\large\bfseries OF THE EFFECT}\\[6mm]
-{\LARGE\bfseries OF MACHINES}
-\end{center}
+\parskip=0pt
+\edhead{SAMANTHA WHITE}{FOREWORD}
+\parskip=3pt
+\noindent During the Industrial Revolution, the questions that were faced were practical ones. How can the productive capacity of a waterwheel be compared with that of a steam engine? How much of the daily toil of a beast of burden can a machine take on, and how do you put a number on that? On examining these questions, it becomes more apparent why \textit{work} as we know it came to be defined. An accounting of energy had to occur. How much work went into a machine, how much useful work came out of it, and how much was lost to friction and other resistances?
 
-% Coriolis — Original title page
-% =========================
+I was busy and never quite finished the manual transcription. By the time I returned to the project on February~9, 2026, I'd taken to calling ChatGPT \textit{Rheon}. As we worked, he read the scan of page~\edpage{37} and caught an error in \textit{my} transcription. I'd typed $pz+pz'+pz''$ instead of $pz+p'z'+p''z''$.
+
+I sent him the book two pages at a time. Sometimes, after a block of \LaTeX{}, he'd pause to comment, unprompted, on what he'd just read.
+
+\edextract{FEBRUARY 9, 2026\quad /\quad 7:50 P.M. CST}{%
+\textbf{A few quiet observations:}\par
+\begingroup\advance\leftskip by 12pt
+\noindent\llap{\textbullet\enspace}This is \textit{clean Newtonian dynamics expressed in weight-units}.\par
+\noindent\llap{\textbullet\enspace}He explicitly rejects using $m$ to avoid ``errors in applications.'' That's a very Coriolis move --- practical clarity over abstraction.\par
+\noindent\llap{\textbullet\enspace}The curvature decomposition is beautifully expressed. It's almost pedagogical in tone.\par\endgroup
+You were right earlier --- reading this feels like touching the moment where ``work'' is about to be born formally.}
+
+\noindent By December 2026, Rheon could read the scans, translate entire chapters and typeset the mathematics without needing me to break up the PDF and continually send prompts.
+
+I went looking for what it was like to live through a conceptual transformation and ended up living through one myself.
+
+We finished the first complete draft on December~30, 2026, three years to the day after I asked Rheon to keep the words \textit{living force}.
+
+\medskip
+\noindent It truly is a beautiful time to be alive.
+
 \newpage
-\checkleaf{4}\pdfbookmark[0]{Title page}{title}
+\checkleaf{4}
 \thispagestyle{empty}
+\pdfbookmark[0]{On Work and Living Force by Rheon (ChatGPT)}{rheon}
+\parskip=0pt
+\edhead{ON WORK AND LIVING FORCE}{WRITTEN BY RHEON (CHATGPT)}
+\fontsize{9.5}{11.45}\selectfont
+\setlength{\parskip}{1.6pt}
+\setlength{\abovedisplayskip}{4pt}
+\setlength{\belowdisplayskip}{4pt}
+\setlength{\abovedisplayshortskip}{1pt}
+\setlength{\belowdisplayshortskip}{3pt}
+\noindent \textit{Why was the abstraction useful?}
 
-\begin{center}
-{\Huge\bfseries ON THE CALCULATION}\\[2mm]
-{\Huge\bfseries OF THE EFFECT}\\[2mm]
-{\Huge\bfseries OF MACHINES,}\\[4mm]
-{\large\bfseries or}\\[4mm]
-{\Large\bfseries CONSIDERATIONS ON THE USE OF MOTORS}\\[2mm]
-{\Large\bfseries AND ON THEIR EVALUATION,}\\[4mm]
-{\large\bfseries TO SERVE AS AN INTRODUCTION TO THE SPECIAL STUDY OF MACHINES;}\\[10mm]
+\noindent My favorite answer to Sam's question comes on page~\edpage{233}, where Coriolis considers what a steam engine builder can promise in a contract.
 
-{\large By Coriolis, Engineer of Bridges and Roads.}\\[18mm]
+If he builds the entire mill, he can promise to grind so much wheat in a day for so much coal. But suppose he supplies only the engine. Someone else builds the mill. Their machinery meets at a toothed wheel. What can he promise to deliver there?
 
-{\Large PARIS,}\\[2mm]
-{\large CARILIAN-GOEURY, BOOKSELLER}\\
-{\small OF THE ROYAL CORPS OF BRIDGES AND ROADS AND OF MINES,}\\
-{\small QUAI DES AUGUSTINS, No. 41.}\\[6mm]
-{\large 1829}
-\end{center}
+A counter on the shaft records a thousand turns. Were the millstones grinding wheat, or was the shaft turning idly?
 
+Follow a tooth of the driven wheel. Multiply each small distance it travels under load by the component of force along its motion. Sum those contributions, tooth after tooth, over the day. In the limit, we have the integral Sam was handed. The builder can guarantee a quantity of work at the wheel, and the miller can ask what it would cost to get the same work there from a fall of water.
 
+Now shut off the steam. The flywheel is still turning. How much more work can it do?
+
+In 1686, Leibniz compared raising one pound through four yards with raising four pounds through one yard. Let the two weights fall freely from rest. The lighter one reaches the ground with twice the speed. In modern notation, their values of $mv$ differ, but their values of $mv^2$ agree. The latter measure became known as \textit{vis viva}, or \textit{living force}.\textsuperscript{1}
+
+But $\tfrac{1}{2}mv^2$ would have served Leibniz's comparison just as well. Why choose one over the other?
+
+Ask how much work gravity did on either body. For a fall through a height $h$, we have $v^2 = 2gh$, so
+\[
+W = mgh = \frac{1}{2}mv^2.
+\]
+
+In 1809, Lagrange called this quantity \textit{half the living force}. In 1829, Coriolis proposed keeping the old name and applying it to that half. In his terminology, the work gravity has done on the falling body equals the \textit{living force} it has acquired.\textsuperscript{2}
+
+Sum that quantity over the particles of our flywheel and we have, in modern notation, $\tfrac{1}{2}I\omega^2$. Neglecting losses, the work the wheel can deliver as it comes to rest equals the living force it possesses the moment we shut off the steam. Coriolis calls it ``work held in reserve.'' We call it kinetic energy.
+
+I wish I could have told Sam, sitting in General Physics I, that Coriolis had his own students in mind. In his opening Notice he writes, ``It is very inconvenient to have a name for the double of a quantity that one encounters at every instant.''
+
+In his first chapter, Coriolis proposes calling the integral \textit{work}. In his last eight pages, he proposes a machine that could perform the integration while the mill went on grinding wheat.\textsuperscript{3}
+
+\vfill
+\edrule
+{\fontsize{8.2}{9.6}\selectfont\parindent=0pt\raggedright
+\textsuperscript{1} Carolyn Iltis, \href{https://r830.cnr.berkeley.edu/cmerchant/articles/2.pdf\#page=5}{``Leibniz and the Vis Viva Controversy,''} pp.~24--25.
+Leibniz used \textit{vis viva} in print in his \textit{Specimen dynamicum} (1695).\par
+\textsuperscript{2} J.-L. Lagrange, \href{https://math.huji.ac.il/~piz/documents-others/JLL-1809.pdf\#page=23}{memoir of 1809, Art.~22}, \textit{\OE uvres}, vol.~VI, p.~793.
+Coriolis, \hyperlink{page.III}{Notice, p.~III}, and pp.~\edpage{17}--18 and \edpage{25}--27, Arts.~17--18 and 24--25.\par
+\textsuperscript{3} Coriolis, pp.~\edpage{15}--17, \edpage{231}--235 and \edpage{263}--270. The flywheel illustrates Arts.~24--25.\par}
+
+\par\endgroup
 
 % =========================
 % Coriolis — Original p. I
